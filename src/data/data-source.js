@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: "mbp-m2-13",
+    image: "bg-[url('/download.jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Macbook Pro M1 | 256GB |8GB | 13-inch",
+    price: 1199000,
+    initialPrice: "#1,299,000.00",
+  },
+  {
+    id: "iphone-13-pro-max",
+    image: "bg-[url('/download(1).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "iphone 13 pro 128GB",
+    price: 849000,
+    initialPrice: "#969,000.00",
+  },
+  {
+    id: "iphone 14 pro max",
+    image: "bg-[url('/download(2).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "iphone 14 128GB",
+    price: 999000,
+    initialPrice: "#1,099,000.00",
+  },
+  {
+    id: "apple airpods pro",
+    image: "bg-[url('/download(3).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Apple AirPods Pro (2nd Gen with MagSafe Charging Case (USB-C))",
+    price: 469000,
+    initialPrice: "#499,000.00",
+  },
+  {
+    id: "apple airpods pro",
+    image: "bg-[url('/download(4).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Apple AirPods Pro (2nd Gen with MagSafe Charging Case (USB-C))",
+    price: 469000,
+    initialPrice: "#499,000.00",
+  },
+  {
+    id: "apple airpods pro",
+    image: "bg-[url('/download(5).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Apple AirPods Pro (2nd Gen with MagSafe Charging Case (USB-C))",
+    price: 469000,
+    initialPrice: "#499,000.00",
+  },
+  {
+    id: "apple airpods pro",
+    image: "bg-[url('/download(6).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Apple AirPods Pro (2nd Gen with MagSafe Charging Case (USB-C))",
+    price: 469000,
+    initialPrice: "#499,000.00",
+  },
+  {
+    id: "apple airpods pro",
+    image: "bg-[url('/images(2).jpeg')]",
+    colors: ["#FF0000", "#0000FF", "#00FF00", "#800080"],
+    name: "Apple AirPods Pro (2nd Gen with MagSafe Charging Case (USB-C))",
+    price: 469000,
+    initialPrice: "#499,000.00",
+  },
+];
+
+export default products;
